@@ -1,9 +1,8 @@
+# Student Result Management System
+
 ## Project Overview
 
 Student Result Management System is a small website made with HTML, CSS and JavaScript. It helps to store student marks and automatically calculates the total, average and grade. Users can add, search, filter and delete results, and the data is saved in the browser.
-# Student Result Management System
-
-A small website to keep student results. Made with HTML, CSS and JavaScript.
 
 ## What You Can Do
 
